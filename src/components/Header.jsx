@@ -5,8 +5,8 @@ const Header = () => {
     <header>
       <h1>Barça Legends</h1>
       <nav>
-        <Link to="/">Inicio</Link>
-        <Link to="/products">Productos</Link>
+        <Link to="/Home">Inicio</Link>
+        <Link to="/dashboard">Productos</Link>
         <Link to="/collections">Colecciones</Link>
         <Link to="/contact">Contacto</Link>
       </nav>
